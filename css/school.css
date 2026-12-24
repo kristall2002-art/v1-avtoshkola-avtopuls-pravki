@@ -237,6 +237,7 @@ html[data-theme="dark"] .ac-tbl,html[data-theme="dark"] .ac-extra{background:rgb
 .acd-hub{fill:#fff}
 .acd-lamp{fill:#fff3a0;opacity:.25;animation:acdlamp 2.4s steps(1) infinite}
 .acd-lamp:nth-of-type(2){animation-delay:.8s}.acd-lamp:nth-of-type(3){animation-delay:1.6s}
+.wr-opts{margin:14px 0 22px}@media (min-width:480px){.wr-opts{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
 @keyframes acdlamp{0%{opacity:1}50%{opacity:.25}}
 .acm-line{fill:none;stroke-width:14;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
 .acm-st{fill:#fff;stroke-width:6}
@@ -245,7 +246,7 @@ html[data-theme="dark"] .ac-tbl,html[data-theme="dark"] .ac-extra{background:rgb
 .acm-lbl{font:700 21px Inter,Arial,sans-serif;fill:rgba(255,255,255,.95)}
 html[data-theme="dark"] .acm-lbl{fill:rgba(255,255,255,.8)}
 @media (max-width:767px){
-  #contacts .vl-more,#contacts .vl-tel .addr-note:last-child{display:none}
+  #contacts .vl-more,#contacts .vl-tel .tel-btn+.addr-note{display:none}
   #contacts .vl-grp summary{padding:6px 0;font-size:14.5px;gap:7px}
   #contacts .vl-grp summary small{font-size:12px}
   #contacts .vl-ol{gap:2px;margin-bottom:6px}

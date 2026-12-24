@@ -14,7 +14,7 @@
     var id = 'pdc' + (++n), d = document.createElement('div');
     d.className = 'pd-consent';
     d.innerHTML = '<input type="checkbox" id="' + id + '" name="pd_consent">' +
-      '<label for="' + id + '">Даю согласие на обработку своих персональных данных (<a href="svedeniya/soglasie_na_obrabotku_pd.pdf" target="_blank" rel="noopener">согласие</a>)</label>' +
+      '<label for="' + id + '">Даю согласие на обработку своих персональных данных (<a href="svedeniya/soglasie_na_obrabotku_pd.pdf" target="_blank" rel="noopener">согласие</a>, <a href="svedeniya/politika_konfidencialnosti.pdf" target="_blank" rel="noopener">политика</a>)</label>' +
       '<span class="pd-err">Отметьте согласие, чтобы отправить заявку</span>';
     var a = f.querySelector('.cb-actions') || f.querySelector('button[type="submit"]');
     if (a && a.parentNode) a.parentNode.insertBefore(d, a); else f.appendChild(d);
