@@ -251,8 +251,8 @@ html[data-theme="dark"] .ac-tbl,html[data-theme="dark"] .ac-extra{background:rgb
 .ms-form{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:8px 0 12px}.ms-cap{font-weight:600}
 .ms-big{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 6px}.ms-big .soc{min-height:60px;font-size:17px;padding:6px 14px 6px 8px;gap:10px}.ms-big .soc-i{width:44px;height:44px}.ms-big .soc-i svg{width:23px;height:23px}.ms-big .soc-max .soc-i svg{width:35px;height:35px}
 .ms-big+.ms-min{display:block;margin-bottom:18px;font-size:14px}
-.bar .bi-ms{opacity:1;gap:2px;padding-top:5px;padding-bottom:8px}@media (max-width:479px){.bar .bi-ms{padding-top:3px;padding-bottom:6px}}@media (max-height:700px){.bar .bi-ms{padding-top:0;padding-bottom:0}}html.nk-compact .bar .bi-ms,html.nk-bar-icons .bar .bi-ms{padding-top:0;padding-bottom:0}.bi-ms b{display:flex;gap:2px}.bi-ms b a{display:grid;place-items:center;width:38px;height:30px}
-.bi-ms b i{width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:#fff}.bi-ms .ms-t i{background:#2aabee}.bi-ms .ms-m i{background:linear-gradient(135deg,#2f80ff,#7b3dff)}
+.bar .bi-ms{opacity:1;gap:2px;padding-top:3px;padding-bottom:9px}@media (max-width:479px){.bar .bi-ms{padding-top:1px;padding-bottom:8px}}@media (max-height:700px){.bar .bi-ms{padding-top:0;padding-bottom:0}}html.nk-compact .bar .bi-ms,html.nk-bar-icons .bar .bi-ms{padding-top:0;padding-bottom:0}.bi-ms b{display:flex;gap:2px}.bi-ms b a{display:grid;place-items:center;width:38px;height:30px}
+.bi-ms b i{font-style:normal;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:#fff}.bi-ms .ms-t i{background:#2aabee}.bi-ms .ms-m i{background:linear-gradient(135deg,#2f80ff,#7b3dff)}
 .bi-ms svg{width:16px;height:16px}.bi-ms .ms-t svg{margin-left:-2px}.bi-ms .ms-m svg{width:23px;height:23px}.bi-ms>a{color:inherit;max-width:100%;display:block}
 html[data-theme="dark"] .ms .soc{background:#14243a;border-color:rgba(255,255,255,.24);color:#e6eef8}
 html[data-hc="1"] .ms .soc{background:#fff;color:#000;border:2px solid #000;box-shadow:none}
