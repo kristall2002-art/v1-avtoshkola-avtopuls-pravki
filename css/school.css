@@ -238,19 +238,25 @@ html[data-theme="dark"] .ac-tbl,html[data-theme="dark"] .ac-extra{background:rgb
 .acd-lamp{fill:#fff3a0;opacity:.25;animation:acdlamp 2.4s steps(1) infinite}
 .acd-lamp:nth-of-type(2){animation-delay:.8s}.acd-lamp:nth-of-type(3){animation-delay:1.6s}
 .wr-opts{margin:14px 0 22px}@media (min-width:480px){.wr-opts{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
-/* 25.12: «Написать» — кнопки со значками Telegram и MAX вместо номера; СМС и почта мельче */
-.ms{display:inline-flex;flex-wrap:wrap;gap:8px;vertical-align:middle}
-.ms .soc{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:4px 16px 4px 5px;border-radius:999px;background:#fff;border:1px solid rgba(31,95,168,.28);color:#12365f;font-weight:700;font-size:15.5px;line-height:1;text-decoration:none!important;box-shadow:0 2px 8px rgba(20,40,70,.12)}
+/* 25.12: «Написать» — три одинаковые кнопки в ряд: Telegram, MAX, почта; под ними «Оставить заявку» к форме записи */
+.ms{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%;max-width:440px}
+.ms .soc{display:flex;align-items:center;justify-content:center;gap:8px;min-width:0;min-height:46px;padding:4px 10px 4px 6px;border-radius:999px;background:#fff;border:1px solid rgba(31,95,168,.28);color:#12365f;font-weight:700;font-size:15px;line-height:1;text-decoration:none!important;box-shadow:0 2px 8px rgba(20,40,70,.12)}
 .ms .soc .soc-n{position:static;width:auto;height:auto;clip:auto;overflow:visible;white-space:nowrap}
 .ms .soc-i{width:34px;height:34px;box-shadow:none}.ms .soc-i svg{width:18px;height:18px}
 .soc-max .soc-i{background:linear-gradient(135deg,#2f80ff,#7b3dff)}.ms .soc-max .soc-i svg{width:27px;height:27px}
-.ms-in{margin:4px 2px}.ms-in .soc{min-height:38px;padding:3px 12px 3px 4px;font-size:14.5px;gap:6px}.ms-in .soc-i{width:30px;height:30px}.ms-in .soc-i svg{width:16px;height:16px}.ms-in .soc-max .soc-i svg{width:24px;height:24px}
-.ms-min{font-size:13px;color:var(--muted)}.ms-min a{color:inherit;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:6px 0}
-.ms-box{flex:0 0 auto;width:100%;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:4px 10px;margin-top:2px}
+.ms .soc-mail .soc-i{background:#d9541e}.ms .soc-mail .soc-i svg{width:21px;height:21px}
+.ms-in{margin:7px 0 0;max-width:400px}
+a.btn.ms-go{display:flex;width:100%;max-width:440px;min-height:46px;margin:8px 0 0;padding:9px 16px;justify-content:center;font-size:16px}.ms-in+a.ms-go{max-width:400px;min-height:42px;font-size:15px}
+@media (max-width:767px){.ms,.ms-in,a.btn.ms-go,.ms-in+a.ms-go{max-width:none}
+.ms:not(.ms-big) .soc{gap:5px;min-height:38px;padding:4px 5px 4px 4px;font-size:12.5px;letter-spacing:-.01em}.ms:not(.ms-big) .soc-i{width:28px;height:28px}.ms:not(.ms-big) .soc-i svg{width:15px;height:15px}.ms:not(.ms-big) .soc-max .soc-i svg{width:23px;height:23px}.ms:not(.ms-big) .soc-mail .soc-i svg{width:18px;height:18px}
+.ms-in .soc,.ms-form .soc{min-height:38px}#contacts .ms-box .ms-go{display:none}
+html body #contacts .mapbox .map-static img{aspect-ratio:650/205!important;object-position:50% 100%}}
+@media (max-width:374px){.ms{gap:5px}.ms:not(.ms-big) .soc{gap:3px;padding:3px;font-size:11.5px;letter-spacing:-.02em}.ms:not(.ms-big) .soc-i{width:22px;height:22px}.ms:not(.ms-big) .soc-i svg{width:12px;height:12px}.ms:not(.ms-big) .soc-max .soc-i svg{width:18px;height:18px}.ms:not(.ms-big) .soc-mail .soc-i svg{width:14px;height:14px}}
+.ms-box{display:flex;flex:0 0 auto;flex-direction:column;align-items:center;width:100%;margin-top:6px}.ms-cap{font-weight:600;margin-bottom:6px}
 @media screen and (max-width:767px){#contacts .ms-box .ms-cap{display:none}}
-.ms-form{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:8px 0 12px}.ms-cap{font-weight:600}
-.ms-big{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 6px}.ms-big .soc{min-height:60px;font-size:17px;padding:6px 14px 6px 8px;gap:10px}.ms-big .soc-i{width:44px;height:44px}.ms-big .soc-i svg{width:23px;height:23px}.ms-big .soc-max .soc-i svg{width:35px;height:35px}
-.ms-big+.ms-min{display:block;margin-bottom:18px;font-size:14px}
+.ms-form{margin:8px 0 14px}.ms-form .ms-cap{display:block}
+.ms-big{margin:14px 0 0;max-width:none}.ms-big .soc{flex-direction:column;gap:7px;padding:12px 4px;border-radius:18px;font-size:16px}.ms-big .soc-i{width:46px;height:46px}.ms-big .soc-i svg{width:24px;height:24px}.ms-big .soc-max .soc-i svg{width:36px;height:36px}.ms-big .soc-mail .soc-i svg{width:28px;height:28px}
+#mailBox a.ms-go{max-width:none;margin:12px 0 16px;min-height:50px}
 .bar .bi-ms{opacity:1;gap:2px;padding-top:3px;padding-bottom:9px}@media (max-width:479px){.bar .bi-ms{padding-top:1px;padding-bottom:8px}}@media (max-height:700px){.bar .bi-ms{padding-top:0;padding-bottom:0}}html.nk-compact .bar .bi-ms,html.nk-bar-icons .bar .bi-ms{padding-top:0;padding-bottom:0}.bi-ms b{display:flex;gap:2px}.bi-ms b a{display:grid;place-items:center;width:38px;height:30px}
 .bi-ms b i{font-style:normal;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:#fff}.bi-ms .ms-t i{background:#2aabee}.bi-ms .ms-m i{background:linear-gradient(135deg,#2f80ff,#7b3dff)}
 .bi-ms svg{width:16px;height:16px}.bi-ms .ms-t svg{margin-left:-2px}.bi-ms .ms-m svg{width:23px;height:23px}.bi-ms>a{color:inherit;max-width:100%;display:block}
