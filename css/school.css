@@ -256,6 +256,7 @@ html body #contacts .mapbox .map-static img{aspect-ratio:650/205!important;objec
 @media screen and (max-width:767px){#contacts .ms-box .ms-cap{display:none}}
 .ms-form{margin:8px 0 14px}.ms-form .ms-cap{display:block}
 .ms-big{margin:14px 0 0;max-width:none}.ms-big .soc{flex-direction:column;gap:7px;padding:12px 4px;border-radius:18px;font-size:16px}.ms-big .soc-i{width:46px;height:46px}.ms-big .soc-i svg{width:24px;height:24px}.ms-big .soc-max .soc-i svg{width:36px;height:36px}.ms-big .soc-mail .soc-i svg{width:28px;height:28px}
+.sv-q .ms-in,.sv-q .ms-in+a.ms-go{width:auto;margin-left:14px;margin-right:14px}.sv-q .ms-in{margin-top:0}.sv-q .ms-in+a.ms-go{margin-bottom:14px}a.btn.ms-go,a.btn.ms-go span{text-decoration:none!important}
 #mailBox a.ms-go{max-width:none;margin:12px 0 16px;min-height:50px}
 .bar .bi-ms{opacity:1;gap:2px;padding-top:3px;padding-bottom:9px}@media (max-width:479px){.bar .bi-ms{padding-top:1px;padding-bottom:8px}}@media (max-height:700px){.bar .bi-ms{padding-top:0;padding-bottom:0}}html.nk-compact .bar .bi-ms,html.nk-bar-icons .bar .bi-ms{padding-top:0;padding-bottom:0}.bi-ms b{display:flex;gap:2px}.bi-ms b a{display:grid;place-items:center;width:38px;height:30px}
 .bi-ms b i{font-style:normal;width:28px;height:28px;border-radius:50%;display:grid;place-items:center;color:#fff}.bi-ms .ms-t i{background:#2aabee}.bi-ms .ms-m i{background:linear-gradient(135deg,#2f80ff,#7b3dff)}
