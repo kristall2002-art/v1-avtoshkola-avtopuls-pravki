@@ -238,6 +238,23 @@ html[data-theme="dark"] .ac-tbl,html[data-theme="dark"] .ac-extra{background:rgb
 .acd-lamp{fill:#fff3a0;opacity:.25;animation:acdlamp 2.4s steps(1) infinite}
 .acd-lamp:nth-of-type(2){animation-delay:.8s}.acd-lamp:nth-of-type(3){animation-delay:1.6s}
 .wr-opts{margin:14px 0 22px}@media (min-width:480px){.wr-opts{grid-template-columns:repeat(auto-fit,minmax(150px,1fr))}}
+/* 25.12: «Написать» — кнопки со значками Telegram и MAX вместо номера; СМС и почта мельче */
+.ms{display:inline-flex;flex-wrap:wrap;gap:8px;vertical-align:middle}
+.ms .soc{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:4px 16px 4px 5px;border-radius:999px;background:#fff;border:1px solid rgba(31,95,168,.28);color:#12365f;font-weight:700;font-size:15.5px;line-height:1;text-decoration:none!important;box-shadow:0 2px 8px rgba(20,40,70,.12)}
+.ms .soc .soc-n{position:static;width:auto;height:auto;clip:auto;overflow:visible;white-space:nowrap}
+.ms .soc-i{width:34px;height:34px;box-shadow:none}.ms .soc-i svg{width:18px;height:18px}
+.soc-max .soc-i{background:linear-gradient(135deg,#2f80ff,#7b3dff)}.ms .soc-max .soc-i svg{width:27px;height:27px}
+.ms-in{margin:4px 2px}.ms-in .soc{min-height:38px;padding:3px 12px 3px 4px;font-size:14.5px;gap:6px}.ms-in .soc-i{width:30px;height:30px}.ms-in .soc-i svg{width:16px;height:16px}.ms-in .soc-max .soc-i svg{width:24px;height:24px}
+.ms-min{font-size:13px;color:var(--muted)}.ms-min a{color:inherit;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:6px 0}
+.ms-box{flex:1 1 100%;display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-top:2px}
+.ms-form{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:8px 0 12px}.ms-cap{font-weight:600}
+.ms-big{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 6px}.ms-big .soc{min-height:60px;font-size:17px;padding:6px 14px 6px 8px;gap:10px}.ms-big .soc-i{width:44px;height:44px}.ms-big .soc-i svg{width:23px;height:23px}.ms-big .soc-max .soc-i svg{width:35px;height:35px}
+.ms-big+.ms-min{display:block;margin-bottom:18px;font-size:14px}
+.bar .bi-ms{opacity:1;gap:3px;padding-top:0;padding-bottom:0}.bi-ms b{display:flex;gap:2px}.bi-ms b a{display:grid;place-items:center;width:38px;height:36px}
+.bi-ms b i{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff}.bi-ms .ms-t i{background:#2aabee}.bi-ms .ms-m i{background:linear-gradient(135deg,#2f80ff,#7b3dff)}
+.bi-ms svg{width:16px;height:16px}.bi-ms .ms-t svg{margin-left:-2px}.bi-ms .ms-m svg{width:24px;height:24px}.bi-ms>a{color:inherit;max-width:100%;display:block}
+html[data-theme="dark"] .ms .soc{background:#14243a;border-color:rgba(255,255,255,.24);color:#e6eef8}
+html[data-hc="1"] .ms .soc{background:#fff;color:#000;border:2px solid #000;box-shadow:none}
 @keyframes acdlamp{0%{opacity:1}50%{opacity:.25}}
 .acm-line{fill:none;stroke-width:14;stroke-linecap:round;stroke-linejoin:round;opacity:.9}
 .acm-st{fill:#fff;stroke-width:6}
