@@ -246,11 +246,12 @@ html[data-theme="dark"] .ac-tbl,html[data-theme="dark"] .ac-extra{background:rgb
 .soc-max .soc-i{background:linear-gradient(135deg,#2f80ff,#7b3dff)}.ms .soc-max .soc-i svg{width:27px;height:27px}
 .ms-in{margin:4px 2px}.ms-in .soc{min-height:38px;padding:3px 12px 3px 4px;font-size:14.5px;gap:6px}.ms-in .soc-i{width:30px;height:30px}.ms-in .soc-i svg{width:16px;height:16px}.ms-in .soc-max .soc-i svg{width:24px;height:24px}
 .ms-min{font-size:13px;color:var(--muted)}.ms-min a{color:inherit;text-decoration:underline;text-underline-offset:3px;display:inline-block;padding:6px 0}
-.ms-box{flex:1 1 100%;display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-top:2px}
+.ms-box{flex:0 0 auto;width:100%;display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-top:2px}
+@media screen and (max-width:767px){#contacts .vl-msg{display:none}.ms-box{justify-content:center}#contacts .ms-box .ms-cap{display:none}}
 .ms-form{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin:8px 0 12px}.ms-cap{font-weight:600}
 .ms-big{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 6px}.ms-big .soc{min-height:60px;font-size:17px;padding:6px 14px 6px 8px;gap:10px}.ms-big .soc-i{width:44px;height:44px}.ms-big .soc-i svg{width:23px;height:23px}.ms-big .soc-max .soc-i svg{width:35px;height:35px}
 .ms-big+.ms-min{display:block;margin-bottom:18px;font-size:14px}
-.bar .bi-ms{opacity:1;gap:3px;padding-top:0;padding-bottom:0}.bi-ms b{display:flex;gap:2px}.bi-ms b a{display:grid;place-items:center;width:38px;height:36px}
+.bar .bi-ms{opacity:1;gap:3px;padding-top:0;padding-bottom:0}.bi-ms b{display:flex;gap:2px}.bi-ms b a{display:grid;place-items:center;width:38px;height:32px}
 .bi-ms b i{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;color:#fff}.bi-ms .ms-t i{background:#2aabee}.bi-ms .ms-m i{background:linear-gradient(135deg,#2f80ff,#7b3dff)}
 .bi-ms svg{width:16px;height:16px}.bi-ms .ms-t svg{margin-left:-2px}.bi-ms .ms-m svg{width:24px;height:24px}.bi-ms>a{color:inherit;max-width:100%;display:block}
 html[data-theme="dark"] .ms .soc{background:#14243a;border-color:rgba(255,255,255,.24);color:#e6eef8}
